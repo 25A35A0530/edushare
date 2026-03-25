@@ -1,0 +1,146 @@
+.createcourse-container {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(135deg, #4e73df, #bed4e0);
+  font-family: 'Segoe UI';
+}
+
+.createcourse-header {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.createcourse-header h1 {
+  font-size: 32px;
+}
+
+.createcourse-header p {
+  opacity: 0.9;
+}
+
+.createcourse-wrapper {
+  display: flex;
+  gap: 30px;
+}
+
+.createcourse-left,
+.createcourse-right {
+  flex: 1;
+  background: rgba(255,255,255,0.95);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.createcourse-right input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.createcourse-left input,
+.createcourse-left textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 15px 0; 
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  box-sizing: border-box; 
+}
+
+.createcourse-upload label {
+  font-weight: bold;
+}
+
+.add-video-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #4e73df;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-video-btn:hover {
+  background: #2e59d9;
+}
+
+.createcourse-submit {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.createcourse-submit button {
+  padding: 14px 40px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  background: #2e59d9;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.createcourse-submit button:hover {
+  transform: scale(1.05);
+}
+
+.createcourse-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.createcourse-popup {
+  background: white;
+  padding: 25px 40px;
+  border-radius: 14px;
+  text-align: center;
+  font-weight: 500;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: popupFade 0.3s ease;
+}
+
+.createcourse-popup.success {
+  border-left: 6px solid #4e73df;
+}
+
+.createcourse-popup.error {
+  border-left: 6px solid #e74a3b;
+}
+
+.createcourse-popup button {
+  margin-top: 15px;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #4e73df;
+  color: white;
+  cursor: pointer;
+}
+
+@keyframes popupFade {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

@@ -1,0 +1,18 @@
+/* .active {
+  background: rgba(255, 255, 255, 0.471);
+  color: #4e73df;
+  font-weight: bold;
+} */
+ .status-complete {
+  color: green;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.status-progress {
+  color: orange;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 8px;
+}
